@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Login Authentication</h1>
+
+  <div id="registerBox">
+    <h2>Register</h2>
+
+    <input type="text" id="regUser" placeholder="Create username">
+    <input type="password" id="regPass" placeholder="Create password">
+
+    <button onclick="register()">Register</button>
+
+    <p>
+      Already registered?
+      <a href="#" onclick="showLogin()">Login here</a>
+    </p>
+  </div>
+
+  <div id="loginBox">
+    <h2>Login</h2>
+
+    <input type="text" id="loginUser" placeholder="Enter username">
+    <input type="password" id="loginPass" placeholder="Enter password">
+
+    <button onclick="login()">Login</button>
+
+    <p>
+      Not registered?
+      <a href="#" onclick="showRegister()">Register first</a>
+    </p>
+  </div>
+
+  <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
